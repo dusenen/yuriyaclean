@@ -710,10 +710,10 @@
   <section class="section" id="portfolio">
     <div class="container">
       <h2 class="section-title">실제 시공 포트폴리오</h2>
-      <p class="section-sub">사진을 누르면 크게 보실 수 있어요. 제주 곳곳의 실제 작업 현장입니다.</p>
+      <p class="section-sub">기본 화면엔 최신 대표 10장만 보여 드려요. 더 많은 사진은 각 카테고리 탭에서 확인하실 수 있습니다.</p>
 
       <div class="filter-bar">
-        <button class="filter-btn active" data-cat="all" type="button">전체 (18)</button>
+        <button class="filter-btn active" data-cat="featured" type="button">최신 추천 (10)</button>
         <button class="filter-btn" data-cat="hotel" type="button">호텔 · 대형시설 (6)</button>
         <button class="filter-btn" data-cat="commercial" type="button">상가 · 건물 외창 (6)</button>
         <button class="filter-btn" data-cat="skylift" type="button">타운하우스 · 아파트 (6)</button>
@@ -721,21 +721,21 @@
 
       <div class="portfolio-grid">
         <!-- 호텔 · 대형시설 (6) -->
-        <article class="port-card" data-cat="hotel" data-title="제주 호텔 · 리조트 로비 유리 파빌리온">
+        <article class="port-card" data-cat="hotel" data-featured="1" data-title="제주 호텔 · 리조트 로비 유리 파빌리온">
           <img src="hotel-1100.jpg" alt="제주 호텔 리조트 유리 파빌리온">
           <div class="port-meta">
             <span class="port-cat">호텔 · 리조트</span>
             <strong>호텔 로비 유리 파빌리온</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="hotel" data-title="호텔 건물 외부 유리창 청소 (상호 모자이크 처리)">
+        <article class="port-card" data-cat="hotel" data-featured="1" data-title="호텔 건물 외부 유리창 청소 (상호 모자이크 처리)">
           <img src="hotel-gloucester.jpg" alt="호텔 외부 유리창 청소">
           <div class="port-meta">
             <span class="port-cat">호텔 · 외부 유리</span>
             <strong>호텔 건물 외부 유리창</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="hotel" data-title="호텔 외벽 고소장비 외부 유리창 시공">
+        <article class="port-card" data-cat="hotel" data-featured="1" data-title="호텔 외벽 고소장비 외부 유리창 시공">
           <img src="hotel-lift.jpg" alt="호텔 외벽 고소작업 외부 유리창">
           <div class="port-meta">
             <span class="port-cat">호텔 · 고소 작업</span>
@@ -749,7 +749,7 @@
             <strong>호텔 수변 유리벽 케어</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="hotel" data-title="골프장 클럽하우스 외부 유리창 청소">
+        <article class="port-card" data-cat="hotel" data-featured="1" data-title="골프장 클럽하우스 외부 유리창 청소">
           <img src="golf-teddy.jpg" alt="골프장 클럽하우스 외부 유리창">
           <div class="port-meta">
             <span class="port-cat">대형시설 · 외부</span>
@@ -765,7 +765,7 @@
         </article>
 
         <!-- 상가 · 건물 외창 (6) -->
-        <article class="port-card" data-cat="commercial" data-title="상가 전면 쇼윈도 거울 마감 (상호·인물 모자이크 처리)">
+        <article class="port-card" data-cat="commercial" data-featured="1" data-title="상가 전면 쇼윈도 거울 마감 (상호·인물 모자이크 처리)">
           <img src="coway-mirror.jpg" alt="상가 전면 쇼윈도 유리창 청소">
           <div class="port-meta">
             <span class="port-cat">상가 · 쇼윈도</span>
@@ -786,14 +786,14 @@
             <strong>건물 대형 외부 유리창</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="commercial" data-title="2층 상가 건물 외부 통유리 하늘 반사 마감">
+        <article class="port-card" data-cat="commercial" data-featured="1" data-title="2층 상가 건물 외부 통유리 하늘 반사 마감">
           <img src="shop-2f-sky.jpg" alt="2층 상가 통유리 하늘 반사">
           <div class="port-meta">
             <span class="port-cat">상가 · 통유리</span>
             <strong>2층 상가 건물 외부 유리</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="commercial" data-title="상가·카페 폴딩도어 외부 유리창 시공">
+        <article class="port-card" data-cat="commercial" data-featured="1" data-title="상가·카페 폴딩도어 외부 유리창 시공">
           <img src="cafe-folding.jpg" alt="상가 카페 폴딩도어 외부 유리창">
           <div class="port-meta">
             <span class="port-cat">상가 · 폴딩도어</span>
@@ -809,14 +809,14 @@
         </article>
 
         <!-- 타운하우스 · 아파트 (6) -->
-        <article class="port-card" data-cat="skylift" data-title="아파트 전체 외부 유리창 청소 (상호·번호판 모자이크 처리)">
+        <article class="port-card" data-cat="skylift" data-featured="1" data-title="아파트 전체 외부 유리창 청소 (상호·번호판 모자이크 처리)">
           <img src="skylift-building.jpg" alt="아파트 전체 외부 유리창 청소">
           <div class="port-meta">
             <span class="port-cat">아파트 · 고소</span>
             <strong>아파트 전체 외부 유리창</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="skylift" data-title="타운하우스·풀빌라 오션뷰 코너 통창 마감">
+        <article class="port-card" data-cat="skylift" data-featured="1" data-title="타운하우스·풀빌라 오션뷰 코너 통창 마감">
           <img src="villa-corner-ocean.jpg" alt="타운하우스 오션뷰 코너 통창">
           <div class="port-meta">
             <span class="port-cat">타운하우스</span>
@@ -830,7 +830,7 @@
             <strong>해풍 염분 제거 대형 통창</strong>
           </div>
         </article>
-        <article class="port-card" data-cat="skylift" data-title="제주 해안 주택·타운하우스 외창 스퀴지 마감">
+        <article class="port-card" data-cat="skylift" data-featured="1" data-title="제주 해안 주택·타운하우스 외창 스퀴지 마감">
           <img src="hero-sunset.jpg" alt="제주 노을 바다 앞 스퀴지 마감">
           <div class="port-meta">
             <span class="port-cat">해안 주택 · 외창</span>
@@ -965,17 +965,23 @@
 
 <script>
 (() => {
-  // Portfolio filter
+  // Portfolio filter (default: newest featured 10 only; full category on tab click)
   const filterBtns = document.querySelectorAll(".filter-btn");
   const portCards = document.querySelectorAll(".port-card");
+  function applyFilter(cat) {
+    portCards.forEach((card) => {
+      const show = cat === "featured"
+        ? card.dataset.featured === "1"
+        : card.dataset.cat === cat;
+      card.classList.toggle("hidden", !show);
+    });
+  }
+  applyFilter("featured");
   filterBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
       filterBtns.forEach((b) => b.classList.remove("active"));
       btn.classList.add("active");
-      const cat = btn.dataset.cat;
-      portCards.forEach((card) => {
-        card.classList.toggle("hidden", cat !== "all" && card.dataset.cat !== cat);
-      });
+      applyFilter(btn.dataset.cat);
     });
   });
 
